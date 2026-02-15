@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="اتصل بنا - مدينة ألعاب نور المقدادية في Diyala, العراق">
+    <meta name="keywords" content="اتصل بنا, مدينة ألعاب, نور المقدادية, Diyala, اتصال, هاتف">
+    
+    <title>اتصل بنا | مدينه العاب نور المقدادية</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts - Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎢</text></svg>">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B35',
+                        secondary: '#4ECDC4',
+                        accent: '#FFE66D',
+                        dark: '#2C3E50',
+                        light: '#ECF0F1',
+                    },
+                    fontFamily: {
+                        arabic: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-arabic bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-md shadow-md" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3 rtl:space-x-reverse">
+                    <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center">
+                        <span class="text-2xl">🎢</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-dark">مدينه العاب</h1>
+                        <p class="text-sm text-primary font-semibold">نور المقدادية</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-1 rtl:space-x-reverse">
+                    <a href="index.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">الرئيسية</a>
+                    <a href="about.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">من نحن</a>
+                    <a href="games.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">ألعابنا</a>
+                    <a href="pricing.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">الأسعار</a>
+                    <a href="events.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">الفعاليات</a>
+                    <a href="gallery.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">معرض الصور</a>
+                    <a href="contact.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all bg-primary/10 text-primary">اتصل بنا</a>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden lg:block">
+                    <a href="pricing.html" class="bg-primary text-white px-6 py-3 rounded-full font-bold hover:bg-orange-600 transition-all transform hover:scale-105 shadow-lg">
+                        احجز الآن <i class="fas fa-ticket-alt rtl:ml-2 rtl:mr-0"></i>
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden text-2xl text-dark" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="lg:hidden hidden bg-white border-t" id="mobile-menu">
+            <div class="px-4 py-4 space-y-2">
+                <a href="index.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">الرئيسية</a>
+                <a href="about.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">من نحن</a>
+                <a href="games.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">ألعابنا</a>
+                <a href="pricing.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">الأسعار</a>
+                <a href="events.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">الفعاليات</a>
+                <a href="gallery.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">معرض الصور</a>
+                <a href="contact.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">اتصل بنا</a>
+                <a href="pricing.html" class="block bg-primary text-white py-3 px-4 rounded-lg text-center font-bold mt-4" onclick="closeMobileMenu()">احجز الآن</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-16 bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-4" data-aos="fade-up">
+                اتصل <span class="text-primary">بنا</span>
+            </h1>
+            <p class="text-xl text-white/80 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                نحن هنا للإجابة على جميع استفساراتكم
+            </p>
+        </div>
+        <!-- Wave Divider -->
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-16">
+                <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="#ECF0F1"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <!-- Phone -->
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon bg-blue-100">
+                        <i class="fas fa-phone text-blue-500"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-dark mb-2">الهاتف</h3>
+                    <p class="text-gray-600 mb-2">للحجز والاستفسار</p>
+                    <a href="tel:+9647700000000" class="text-primary font-bold">+964 770 000 0000</a>
+                </div>
+                
+                <!-- WhatsApp -->
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-icon bg-green-100">
+                        <i class="fab fa-whatsapp text-green-500"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-dark mb-2">واتساب</h3>
+                    <p class="text-gray-600 mb-2">تواصل سريع</p>
+                    <a href="https://wa.me/9647700000000" class="text-primary font-bold">اضغط للدردشة</a>
+                </div>
+                
+                <!-- Email -->
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-icon bg-purple-100">
+                        <i class="fas fa-envelope text-purple-500"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-dark mb-2">البريد الإلكتروني</h3>
+                    <p class="text-gray-600 mb-2">للاستفسارات العامة</p>
+                    <a href="mailto:info@noor-almqadasia.com" class="text-primary font-bold">info@noor-almqadasia.com</a>
+                </div>
+                
+                <!-- Location -->
+                <div class="contact-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="contact-icon bg-red-100">
+                        <i class="fas fa-map-marker-alt text-red-500"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-dark mb-2">الموقع</h3>
+                    <p class="text-gray-600 mb-2">Diyala, Iraq</p>
+                    <a href="#map" class="text-primary font-bold">عرض على الخريطة</a>
+                </div>
+            </div>
+            
+            <!-- Contact Form & Map -->
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div data-aos="fade-up">
+                    <div class="bg-white rounded-3xl shadow-xl p-8">
+                        <h3 class="text-2xl font-bold text-dark mb-6">أرسل لنا رسالة</h3>
+                        <form id="contact-form" class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-semibold text-dark mb-2">الاسم</label>
+                                    <input type="text" name="name" required class="form-input" placeholder="أدخل اسمك">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-dark mb-2">رقم الهاتف</label>
+                                    <input type="tel" name="phone" required class="form-input" placeholder="07700000000">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold text-dark mb-2">البريد الإلكتروني (اختياري)</label>
+                                <input type="email" name="email" class="form-input" placeholder="example@email.com">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold text-dark mb-2">نوع الاستفسار</label>
+                                <select name="subject" required class="form-input">
+                                    <option value="">اختر نوع الاستفسار</option>
+                                    <option value="booking">حجز تذاكر</option>
+                                    <option value="event">حجز فعالية</option>
+                                    <option value="feedback">اقتراح أو شكوى</option>
+                                    <option value="general">استفسار عام</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold text-dark mb-2">الرسالة</label>
+                                <textarea name="message" rows="4" required class="form-input" placeholder="اكتب رسالتك هنا..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-primary text-white py-4 rounded-full font-bold hover:bg-orange-600 transition-all transform hover:scale-105 shadow-lg">
+                                <i class="fas fa-paper-plane rtl:ml-2 rtl:mr-0"></i>
+                                إرسال الرسالة
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Map -->
+                <div data-aos="fade-up" id="map">
+                    <div class="bg-white rounded-3xl shadow-xl p-4 h-full">
+                        <h3 class="text-2xl font-bold text-dark mb-4">موقعنا</h3>
+                        <div class="bg-gray-200 rounded-2xl h-[400px] flex items-center justify-center">
+                            <!-- Google Maps Embed -->
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d104872.7682241844!2d44.9667!3d33.75!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15573e2a1a1a1a1a%3A0x1a1a1a1a1a1a1a1!2z2KfZhNix2LPYqtin2YTYjCDYp9mE2LrYsdio!5e0!3m2!1sen!2siq!4v1234567890!5m2!1sen!2siq" 
+                                width="100%" 
+                                height="100%" 
+                                style="border:0; border-radius: 1rem;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <div class="mt-4">
+                            <p class="text-gray-600"><i class="fas fa-map-marker-alt text-primary rtl:ml-2 rtl:mr-0"></i> Diyala, Iraq</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opening Hours -->
+    <section class="py-20 bg-gradient-to-br from-dark via-gray-800 to-dark">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <div class="inline-block bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                    أوقات العمل
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">
+                    نحن <span class="text-primary">مفتوحون</span>
+                </h2>
+            </div>
+            
+            <div class="hours-card" data-aos="fade-up">
+                <div class="hours-item">
+                    <span class="font-semibold">السبت</span>
+                    <span class="font-bold">10:00 ص - 10:00 م</span>
+                </div>
+                <div class="hours-item">
+                    <span class="font-semibold">الأحد</span>
+                    <span class="font-bold">10:00 ص - 10:00 م</span>
+                </div>
+                <div class="hours-item">
+                    <span class="font-semibold">الاثنين</span>
+                    <span class="font-bold">10:00 ص - 10:00 م</span>
+                </div>
+                <div class="hours-item">
+                    <span class="font-semibold">الثلاثاء</span>
+                    <span class="font-bold">10:00 ص - 10:00 م</span>
+                </div>
+                <div class="hours-item">
+                    <span class="font-semibold">الأربعاء</span>
+                    <span class="font-bold">10:00 ص - 10:00 م</span>
+                </div>
+                <div class="hours-item">
+                    <span class="font-semibold">الخميس</span>
+                    <span class="font-bold">10:00 ص - 10:00 م</span>
+                </div>
+                <div class="hours-item">
+                    <span class="font-semibold">الجمعة</span>
+                    <span class="font-bold">2:00 م - 11:00 م</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-dark mb-8" data-aos="fade-up">تابعنا على التواصل الاجتماعي</h2>
+            <div class="flex justify-center gap-6" data-aos="fade-up" data-aos-delay="100">
+                <a href="#" class="social-link social-facebook w-16 h-16 text-xl">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link social-instagram w-16 h-16 text-xl">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link social-whatsapp w-16 h-16 text-xl">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="#" class="social-link social-youtube w-16 h-16 text-xl">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- About -->
+                <div>
+                    <div class="flex items-center space-x-3 rtl:space-x-reverse mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center">
+                            <span class="text-2xl">🎢</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">مدينه العاب</h3>
+                            <p class="text-primary font-semibold">نور المقدادية</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        الوجهة الأولى للترفيه العائلي في Diyala. نوفر أفضل التجارب الممتعة والآمنة لجميع الأعمار.
+                    </p>
+                    <div class="flex space-x-4 rtl:space-x-reverse">
+                        <a href="#" class="social-link social-facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link social-instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link social-whatsapp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-link social-youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">روابط سريعة</h4>
+                    <ul class="space-y-3 footer-links">
+                        <li><a href="index.html" class="hover:text-primary transition-colors">الرئيسية</a></li>
+                        <li><a href="about.html" class="hover:text-primary transition-colors">من نحن</a></li>
+                        <li><a href="games.html" class="hover:text-primary transition-colors">ألعابنا</a></li>
+                        <li><a href="pricing.html" class="hover:text-primary transition-colors">الأسعار</a></li>
+                        <li><a href="events.html" class="hover:text-primary transition-colors">الفعاليات</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition-colors">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">معلومات الاتصال</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-map-marker-alt text-primary"></i>
+                            <span>Diyala, Iraq</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone text-primary"></i>
+                            <span>+964 770 000 0000</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-primary"></i>
+                            <span>info@noor-almqadasia.com</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-clock text-primary"></i>
+                            <span>يومياً: 10:00 ص - 10:00 م</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">النشرة البريدية</h4>
+                    <p class="text-gray-400 mb-4">اشترك للحصول على أحدث العروض والأخبار</p>
+                    <form id="newsletter-form" class="space-y-3">
+                        <input type="email" placeholder="بريدك الإلكتروني" class="w-full px-4 py-3 rounded-lg newsletter-input">
+                        <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg font-bold hover:bg-orange-600 transition-all">
+                            اشترك
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2024 مدينه العاب نور المقدادية. جميع الحقوق محفوظة.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/9647700000000" target="_blank" aria-label="تواصل عبر واتساب">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

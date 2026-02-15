@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ألعاب ومدينة ألعاب نور المقدادية - اكتشف أحدث وأفضل الألعاب الترفيهية في Diyala">
+    <meta name="keywords" content="ألعاب, مدينة ألعاب, نور المقدادية, العاب ترفيهية, العاب أطفال, Diyala">
+    
+    <title>ألعابنا | مدينه العاب نور المقدادية</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts - Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎢</text></svg>">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B35',
+                        secondary: '#4ECDC4',
+                        accent: '#FFE66D',
+                        dark: '#2C3E50',
+                        light: '#ECF0F1',
+                    },
+                    fontFamily: {
+                        arabic: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-arabic bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-md shadow-md" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3 rtl:space-x-reverse">
+                    <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center">
+                        <span class="text-2xl">🎢</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-dark">مدينه العاب</h1>
+                        <p class="text-sm text-primary font-semibold">نور المقدادية</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-1 rtl:space-x-reverse">
+                    <a href="index.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">الرئيسية</a>
+                    <a href="about.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">من نحن</a>
+                    <a href="games.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all bg-primary/10 text-primary">ألعابنا</a>
+                    <a href="pricing.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">الأسعار</a>
+                    <a href="events.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">الفعاليات</a>
+                    <a href="gallery.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">معرض الصور</a>
+                    <a href="contact.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">اتصل بنا</a>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden lg:block">
+                    <a href="pricing.html" class="bg-primary text-white px-6 py-3 rounded-full font-bold hover:bg-orange-600 transition-all transform hover:scale-105 shadow-lg">
+                        احجز الآن <i class="fas fa-ticket-alt rtl:ml-2 rtl:mr-0"></i>
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden text-2xl text-dark" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="lg:hidden hidden bg-white border-t" id="mobile-menu">
+            <div class="px-4 py-4 space-y-2">
+                <a href="index.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">الرئيسية</a>
+                <a href="about.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">من نحن</a>
+                <a href="games.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">ألعابنا</a>
+                <a href="pricing.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">الأسعار</a>
+                <a href="events.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">الفعاليات</a>
+                <a href="gallery.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">معرض الصور</a>
+                <a href="contact.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">اتصل بنا</a>
+                <a href="pricing.html" class="block bg-primary text-white py-3 px-4 rounded-lg text-center font-bold mt-4" onclick="closeMobileMenu()">احجز الآن</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-16 bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-4" data-aos="fade-up">
+                ألعاب<span class="text-primary">نا</span>
+            </h1>
+            <p class="text-xl text-white/80 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                اكتشف مجموعة متنوعة من الألعاب المناسبة لجميع الأعمار
+            </p>
+        </div>
+        <!-- Wave Divider -->
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-16">
+                <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="#ECF0F1"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16" data-aos="fade-up">
+                <div class="inline-block bg-secondary/10 text-secondary px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                    ألعابنا المميزة
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-dark mb-4">
+                    اكتشف عالماً من <span class="text-primary">المرح والإثارة</span>
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    نوفر مجموعة متنوعة من الألعاب المناسبة لجميع الأعمار. من ألعاب الأطفال إلى ألعاب المغامرات للعائلات.
+                </p>
+            </div>
+            
+            <!-- Game Categories -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12" data-aos="fade-up">
+                <button class="filter-btn active px-6 py-3 rounded-full bg-primary text-white font-semibold transition-all" data-filter="all">
+                    الكل
+                </button>
+                <button class="filter-btn px-6 py-3 rounded-full bg-gray-100 text-gray-700 font-semibold hover:bg-primary hover:text-white transition-all" data-filter="kids">
+                    ألعاب الأطفال
+                </button>
+                <button class="filter-btn px-6 py-3 rounded-full bg-gray-100 text-gray-700 font-semibold hover:bg-primary hover:text-white transition-all" data-filter="family">
+                    ألعاب عائلية
+                </button>
+                <button class="filter-btn px-6 py-3 rounded-full bg-gray-100 text-gray-700 font-semibold hover:bg-primary hover:text-white transition-all" data-filter="adventure">
+                    مغامرات
+                </button>
+                <button class="filter-btn px-6 py-3 rounded-full bg-gray-100 text-gray-700 font-semibold hover:bg-primary hover:text-white transition-all" data-filter="electronic">
+                    إلكترونية
+                </button>
+            </div>
+            
+            <!-- Games Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Game Card 1 -->
+                <div class="game-card group" data-category="kids" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative bg-gradient-to-br from-pink-400 to-pink-600 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2">
+                        <div class="h-56 flex items-center justify-center bg-white/10">
+                            <span class="text-8xl">🎠</span>
+                        </div>
+                        <div class="p-6 bg-white">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="bg-pink-100 text-pink-600 px-3 py-1 rounded-full text-sm font-semibold">أطفال</span>
+                                <span class="text-green-500 text-sm font-semibold"><i class="fas fa-circle text-xs rtl:ml-1 rtl:mr-0"></i> متوفر</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark mb-2">المهرج الدوار</h3>
+                            <p class="text-gray-500 text-sm mb-4">لعبة كلاسيكية محبوبة للأطفال من جميع الأعمار</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">IQD 5,000</span>
+                                <button class="bg-primary text-white px-5 py-2 rounded-full text-sm hover:bg-orange-600 transition-all" onclick="openBookingModal('المهرج الدوار')">
+                                    احجز الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Game Card 2 -->
+                <div class="game-card group" data-category="adventure" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative bg-gradient-to-br from-purple-400 to-purple-600 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2">
+                        <div class="h-56 flex items-center justify-center bg-white/10">
+                            <span class="text-8xl">🎢</span>
+                        </div>
+                        <div class="p-6 bg-white">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">مغامرات</span>
+                                <span class="text-green-500 text-sm font-semibold"><i class="fas fa-circle text-xs rtl:ml-1 rtl:mr-0"></i> متوفر</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark mb-2">قطار السريع</h3>
+                            <p class="text-gray-500 text-sm mb-4">مغامرة مثيرة بقطار سريع عبر المدينة</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">IQD 10,000</span>
+                                <button class="bg-primary text-white px-5 py-2 rounded-full text-sm hover:bg-orange-600 transition-all" onclick="openBookingModal('قطار السريع')">
+                                    احجز الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Game Card 3 -->
+                <div class="game-card group" data-category="electronic" data-aos="fade-up" data-aos-delay="300">
+                    <div class="relative bg-gradient-to-br from-blue-400 to-blue-600 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2">
+                        <div class="h-56 flex items-center justify-center bg-white/10">
+                            <span class="text-8xl">🕹️</span>
+                        </div>
+                        <div class="p-6 bg-white">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">إلكترونية</span>
+                                <span class="text-green-500 text-sm font-semibold"><i class="fas fa-circle text-xs rtl:ml-1 rtl:mr-0"></i> متوفر</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark mb-2">ألعاب الفيديو</h3>
+                            <p class="text-gray-500 text-sm mb-4">مجموعة من أحدث ألعاب الفيديو والكونسول</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">IQD 8,000</span>
+                                <button class="bg-primary text-white px-5 py-2 rounded-full text-sm hover:bg-orange-600 transition-all" onclick="openBookingModal('ألعاب الفيديو')">
+                                    احجز الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Game Card 4 -->
+                <div class="game-card group" data-category="family" data-aos="fade-up" data-aos-delay="400">
+                    <div class="relative bg-gradient-to-br from-green-400 to-green-600 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2">
+                        <div class="h-56 flex items-center justify-center bg-white/10">
+                            <span class="text-8xl">🎳</span>
+                        </div>
+                        <div class="p-6 bg-white">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">عائلية</span>
+                                <span class="text-green-500 text-sm font-semibold"><i class="fas fa-circle text-xs rtl:ml-1 rtl:mr-0"></i> متوفر</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark mb-2">بولينغ</h3>
+                            <p class="text-gray-500 text-sm mb-4">متعة البولينغ للعائلة والأصدقاء</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">IQD 15,000</span>
+                                <button class="bg-primary text-white px-5 py-2 rounded-full text-sm hover:bg-orange-600 transition-all" onclick="openBookingModal('بولينغ')">
+                                    احجز الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Game Card 5 -->
+                <div class="game-card group" data-category="kids" data-aos="fade-up" data-aos-delay="500">
+                    <div class="relative bg-gradient-to-br from-yellow-400 to-orange-500 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2">
+                        <div class="h-56 flex items-center justify-center bg-white/10">
+                            <span class="text-8xl">🛝</span>
+                        </div>
+                        <div class="p-6 bg-white">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm font-semibold">أطفال</span>
+                                <span class="text-green-500 text-sm font-semibold"><i class="fas fa-circle text-xs rtl:ml-1 rtl:mr-0"></i> متوفر</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark mb-2">مدينة الأطفال</h3>
+                            <p class="text-gray-500 text-sm mb-4">منطقة آمنة وممتعة للأطفال الصغار</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">IQD 12,000</span>
+                                <button class="bg-primary text-white px-5 py-2 rounded-full text-sm hover:bg-orange-600 transition-all" onclick="openBookingModal('مدينة الأطفال')">
+                                    احجز الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Game Card 6 -->
+                <div class="game-card group" data-category="adventure" data-aos="fade-up" data-aos-delay="600">
+                    <div class="relative bg-gradient-to-br from-red-400 to-red-600 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2">
+                        <div class="h-56 flex items-center justify-center bg-white/10">
+                            <span class="text-8xl">🏎️</span>
+                        </div>
+                        <div class="p-6 bg-white">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-semibold">مغامرات</span>
+                                <span class="text-green-500 text-sm font-semibold"><i class="fas fa-circle text-xs rtl:ml-1 rtl:mr-0"></i> متوفر</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark mb-2">سباق السيارات</h3>
+                            <p class="text-gray-500 text-sm mb-4">تحدى أصدقاءك في سباق السيارات الكهربائية</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">IQD 12,000</span>
+                                <button class="bg-primary text-white px-5 py-2 rounded-full text-sm hover:bg-orange-600 transition-all" onclick="openBookingModal('سباق السيارات')">
+                                    احجز الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Game Card 7 -->
+                <div class="game-card group" data-category="family" data-aos="fade-up" data-aos-delay="700">
+                    <div class="relative bg-gradient-to-br from-indigo-400 to-indigo-600 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2">
+                        <div class="h-56 flex items-center justify-center bg-white/10">
+                            <span class="text-8xl">🌀</span>
+                        </div>
+                        <div class="p-6 bg-white">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="bg-indigo-100 text-indigo-600 px-3 py-1 rounded-full text-sm font-semibold">عائلية</span>
+                                <span class="text-green-500 text-sm font-semibold"><i class="fas fa-circle text-xs rtl:ml-1 rtl:mr-0"></i> متوفر</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark mb-2">الدوامة</h3>
+                            <p class="text-gray-500 text-sm mb-4">لعبة الدوارة المثيرة للعائلة</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">IQD 8,000</span>
+                                <button class="bg-primary text-white px-5 py-2 rounded-full text-sm hover:bg-orange-600 transition-all" onclick="openBookingModal('الدوامة')">
+                                    احجز الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Game Card 8 -->
+                <div class="game-card group" data-category="kids" data-aos="fade-up" data-aos-delay="800">
+                    <div class="relative bg-gradient-to-br from-teal-400 to-teal-600 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2">
+                        <div class="h-56 flex items-center justify-center bg-white/10">
+                            <span class="text-8xl">🐎</span>
+                        </div>
+                        <div class="p-6 bg-white">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="bg-teal-100 text-teal-600 px-3 py-1 rounded-full text-sm font-semibold">أطفال</span>
+                                <span class="text-green-500 text-sm font-semibold"><i class="fas fa-circle text-xs rtl:ml-1 rtl:mr-0"></i> متوفر</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark mb-2">خيل الأطفال</h3>
+                            <p class="text-gray-500 text-sm mb-4">لعبة خيل صغيرة للأطفال</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">IQD 3,000</span>
+                                <button class="bg-primary text-white px-5 py-2 rounded-full text-sm hover:bg-orange-600 transition-all" onclick="openBookingModal('خيل الأطفال')">
+                                    احجز الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Game Card 9 -->
+                <div class="game-card group" data-category="electronic" data-aos="fade-up" data-aos-delay="900">
+                    <div class="relative bg-gradient-to-br from-cyan-400 to-cyan-600 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2">
+                        <div class="h-56 flex items-center justify-center bg-white/10">
+                            <span class="text-8xl">🎮</span>
+                        </div>
+                        <div class="p-6 bg-white">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="bg-cyan-100 text-cyan-600 px-3 py-1 rounded-full text-sm font-semibold">إلكترونية</span>
+                                <span class="text-green-500 text-sm font-semibold"><i class="fas fa-circle text-xs rtl:ml-1 rtl:mr-0"></i> متوفر</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-dark mb-2">صالة الألعاب</h3>
+                            <p class="text-gray-500 text-sm mb-4">أحدث ألعاب الفيديو والاركيد</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">IQD 10,000</span>
+                                <button class="bg-primary text-white px-5 py-2 rounded-full text-sm hover:bg-orange-600 transition-all" onclick="openBookingModal('صالة الألعاب')">
+                                    احجز الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- View More Button -->
+            <div class="text-center mt-12" data-aos="fade-up">
+                <a href="pricing.html" class="bg-dark text-white px-10 py-4 rounded-full font-bold hover:bg-gray-800 transition-all transform hover:scale-105 shadow-lg inline-flex items-center">
+                    احجز لعبتك المفضلة <i class="fas fa-ticket-alt rtl:ml-2 rtl:mr-0"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="booking-modal">
+        <div class="modal-content">
+            <div class="p-8">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-2xl font-bold text-dark">حجز اللعبة</h3>
+                    <button onclick="closeBookingModal()" class="text-gray-500 hover:text-dark">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                </div>
+                <form id="game-booking-form">
+                    <input type="hidden" id="booking-game" name="game">
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-semibold text-dark mb-2">الاسم</label>
+                            <input type="text" name="name" required class="form-input" placeholder="أدخل اسمك">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-dark mb-2">رقم الهاتف</label>
+                            <input type="tel" name="phone" required class="form-input" placeholder="مثال: 07700000000">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-dark mb-2">عدد الأشخاص</label>
+                            <input type="number" name="guests" required class="form-input" placeholder="عدد الأشخاص" min="1">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-dark mb-2">التاريخ</label>
+                            <input type="date" name="date" required class="form-input">
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full bg-primary text-white py-4 rounded-full font-bold hover:bg-orange-600 transition-all mt-6">
+                        تأكيد الحجز
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- About -->
+                <div>
+                    <div class="flex items-center space-x-3 rtl:space-x-reverse mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center">
+                            <span class="text-2xl">🎢</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">مدينه العاب</h3>
+                            <p class="text-primary font-semibold">نور المقدادية</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        الوجهة الأولى للترفيه العائلي في Diyala. نوفر أفضل التجارب الممتعة والآمنة لجميع الأعمار.
+                    </p>
+                    <div class="flex space-x-4 rtl:space-x-reverse">
+                        <a href="#" class="social-link social-facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link social-instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link social-whatsapp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-link social-youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">روابط سريعة</h4>
+                    <ul class="space-y-3 footer-links">
+                        <li><a href="index.html" class="hover:text-primary transition-colors">الرئيسية</a></li>
+                        <li><a href="about.html" class="hover:text-primary transition-colors">من نحن</a></li>
+                        <li><a href="games.html" class="hover:text-primary transition-colors">ألعابنا</a></li>
+                        <li><a href="pricing.html" class="hover:text-primary transition-colors">الأسعار</a></li>
+                        <li><a href="events.html" class="hover:text-primary transition-colors">الفعاليات</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition-colors">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">معلومات الاتصال</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-map-marker-alt text-primary"></i>
+                            <span>Diyala, Iraq</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone text-primary"></i>
+                            <span>+964 770 000 0000</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-primary"></i>
+                            <span>info@noor-almqadasia.com</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-clock text-primary"></i>
+                            <span>يومياً: 10:00 ص - 10:00 م</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">النشرة البريدية</h4>
+                    <p class="text-gray-400 mb-4">اشترك للحصول على أحدث العروض والأخبار</p>
+                    <form id="newsletter-form" class="space-y-3">
+                        <input type="email" placeholder="بريدك الإلكتروني" class="w-full px-4 py-3 rounded-lg newsletter-input">
+                        <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg font-bold hover:bg-orange-600 transition-all">
+                            اشترك
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2024 مدينه العاب نور المقدادية. جميع الحقوق محفوظة.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/9647700000000" target="_blank" aria-label="تواصل عبر واتساب">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

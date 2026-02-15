@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="معرض صور وفيديوهات مدينة ألعاب نور المقدادية - اكتشف لحظات المرح والمتعة">
+    <meta name="keywords" content="معرض صور, فيديوهات, مدينة ألعاب, نور المقدادية, Diyala">
+    
+    <title>معرض الصور | مدينه العاب نور المقدادية</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts - Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎢</text></svg>">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B35',
+                        secondary: '#4ECDC4',
+                        accent: '#FFE66D',
+                        dark: '#2C3E50',
+                        light: '#ECF0F1',
+                    },
+                    fontFamily: {
+                        arabic: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-arabic bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-md shadow-md" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3 rtl:space-x-reverse">
+                    <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center">
+                        <span class="text-2xl">🎢</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-dark">مدينه العاب</h1>
+                        <p class="text-sm text-primary font-semibold">نور المقدادية</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-1 rtl:space-x-reverse">
+                    <a href="index.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">الرئيسية</a>
+                    <a href="about.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">من نحن</a>
+                    <a href="games.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">ألعابنا</a>
+                    <a href="pricing.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">الأسعار</a>
+                    <a href="events.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">الفعاليات</a>
+                    <a href="gallery.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all bg-primary/10 text-primary">معرض الصور</a>
+                    <a href="contact.html" class="nav-link px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-all">اتصل بنا</a>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden lg:block">
+                    <a href="pricing.html" class="bg-primary text-white px-6 py-3 rounded-full font-bold hover:bg-orange-600 transition-all transform hover:scale-105 shadow-lg">
+                        احجز الآن <i class="fas fa-ticket-alt rtl:ml-2 rtl:mr-0"></i>
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden text-2xl text-dark" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="lg:hidden hidden bg-white border-t" id="mobile-menu">
+            <div class="px-4 py-4 space-y-2">
+                <a href="index.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">الرئيسية</a>
+                <a href="about.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">من نحن</a>
+                <a href="games.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">ألعابنا</a>
+                <a href="pricing.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">الأسعار</a>
+                <a href="events.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">الفعاليات</a>
+                <a href="gallery.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">معرض الصور</a>
+                <a href="contact.html" class="block py-3 px-4 rounded-lg hover:bg-primary hover:text-white transition-all" onclick="closeMobileMenu()">اتصل بنا</a>
+                <a href="pricing.html" class="block bg-primary text-white py-3 px-4 rounded-lg text-center font-bold mt-4" onclick="closeMobileMenu()">احجز الآن</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-16 bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-4" data-aos="fade-up">
+                معرض <span class="text-primary">الصور</span>
+            </h1>
+            <p class="text-xl text-white/80 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                اكتشف لحظات المرح والمتعة التي ينتظرها زوارنا
+            </p>
+        </div>
+        <!-- Wave Divider -->
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-16">
+                <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="#ECF0F1"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12" data-aos="fade-up">
+                <button class="filter-btn active px-6 py-3 rounded-full bg-primary text-white font-semibold transition-all" data-filter="all">
+                    الكل
+                </button>
+                <button class="filter-btn px-6 py-3 rounded-full bg-gray-100 text-gray-700 font-semibold hover:bg-primary hover:text-white transition-all" data-filter="games">
+                    الألعاب
+                </button>
+                <button class="filter-btn px-6 py-3 rounded-full bg-gray-100 text-gray-700 font-semibold hover:bg-primary hover:text-white transition-all" data-filter="birthday">
+                    أعياد الميلاد
+                </button>
+                <button class="filter-btn px-6 py-3 rounded-full bg-gray-100 text-gray-700 font-semibold hover:bg-primary hover:text-white transition-all" data-filter="facilities">
+                    المرافق
+                </button>
+            </div>
+            
+            <!-- Photo Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item group cursor-pointer" data-category="games" data-aos="fade-up" data-aos-delay="100" onclick="openLightbox('https://images.unsplash.com/photo-1511882150382-421056c89033?w=600', 'لعبة القطار')">
+                    <div class="aspect-square bg-gradient-to-br from-purple-400 to-purple-600 rounded-xl overflow-hidden relative">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <span class="text-6xl">🎢</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item group cursor-pointer" data-category="birthday" data-aos="fade-up" data-aos-delay="150" onclick="openLightbox('https://images.unsplash.com/photo-1530103862676-de3c9a59af38?w=600', 'حفلة عيد ميلاد')">
+                    <div class="aspect-square bg-gradient-to-br from-pink-400 to-pink-600 rounded-xl overflow-hidden relative">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <span class="text-6xl">🎂</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item group cursor-pointer" data-category="games" data-aos="fade-up" data-aos-delay="200" onclick="openLightbox('https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=600', 'ألعاب الفيديو')">
+                    <div class="aspect-square bg-gradient-to-br from-blue-400 to-blue-600 rounded-xl overflow-hidden relative">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <span class="text-6xl">🕹️</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item group cursor-pointer" data-category="facilities" data-aos="fade-up" data-aos-delay="250" onclick="openLightbox('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600', 'منطقة الأطفال')">
+                    <div class="aspect-square bg-gradient-to-br from-green-400 to-green-600 rounded-xl overflow-hidden relative">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <span class="text-6xl">🛝</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item group cursor-pointer" data-category="games" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox('https://images.unsplash.com/photo-1533240332313-0db49b459ad6?w=600', 'البولينغ')">
+                    <div class="aspect-square bg-gradient-to-br from-yellow-400 to-orange-500 rounded-xl overflow-hidden relative">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <span class="text-6xl">🎳</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item group cursor-pointer" data-category="birthday" data-aos="fade-up" data-aos-delay="350" onclick="openLightbox('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600', 'احتفالات')">
+                    <div class="aspect-square bg-gradient-to-br from-red-400 to-red-600 rounded-xl overflow-hidden relative">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <span class="text-6xl">🎉</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 7 -->
+                <div class="gallery-item group cursor-pointer" data-category="games" data-aos="fade-up" data-aos-delay="400" onclick="openLightbox('https://images.unsplash.com/photo-1599690433485-44d2f495c5a9?w=600', 'سباق السيارات')">
+                    <div class="aspect-square bg-gradient-to-br from-indigo-400 to-indigo-600 rounded-xl overflow-hidden relative">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <span class="text-6xl">🏎️</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 8 -->
+                <div class="gallery-item group cursor-pointer" data-category="facilities" data-aos="fade-up" data-aos-delay="450" onclick="openLightbox('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600', 'المدخل الرئيسي')">
+                    <div class="aspect-square bg-gradient-to-br from-teal-400 to-teal-600 rounded-xl overflow-hidden relative">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <span class="text-6xl">🎠</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 9 -->
+                <div class="gallery-item group cursor-pointer" data-category="games" data-aos="fade-up" data-aos-delay="500" onclick="openLightbox('https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?w=600', 'المهرج الدوار')">
+                    <div class="aspect-square bg-gradient-to-br from-pink-400 to-rose-600 rounded-xl overflow-hidden relative">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <span class="text-6xl">🎠</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 10 -->
+                <div class="gallery-item group cursor-pointer" data-category="birthday" data-aos="fade-up" data-aos-delay="550" onclick="openLightbox('https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=600', 'القاعة الخاصة')">
+                    <div class="aspect-square bg-gradient-to-br from-purple-400 to-purple-700 rounded-xl overflow-hidden relative">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <span class="text-6xl">🎊</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 11 -->
+                <div class="gallery-item group cursor-pointer" data-category="facilities" data-aos="fade-up" data-aos-delay="600" onclick="openLightbox('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600', 'المقهى')">
+                    <div class="aspect-square bg-gradient-to-br from-amber-400 to-orange-500 rounded-xl overflow-hidden relative">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <span class="text-6xl">☕</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 12 -->
+                <div class="gallery-item group cursor-pointer" data-category="games" data-aos="fade-up" data-aos-delay="650" onclick="openLightbox('https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600', 'الألعاب الإلكترونية')">
+                    <div class="aspect-square bg-gradient-to-br from-cyan-400 to-blue-600 rounded-xl overflow-hidden relative">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <span class="text-6xl">🎮</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fas fa-search-plus text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <div class="inline-block bg-red-100 text-red-600 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                    الفيديوهات
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-dark mb-4">
+                    شاهد <span class="text-primary">فيديوهات</span> مدينتنا
+                </h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Video 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="aspect-video bg-gradient-to-br from-red-500 to-red-700 flex items-center justify-center relative cursor-pointer" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+                        <span class="text-6xl">🎬</span>
+                        <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center">
+                                <i class="fas fa-play text-red-500 text-2xl rtl:mr-1 rtl:ml-0"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-dark">جولة في مدينة الألعاب</h3>
+                        <p class="text-gray-500 text-sm">استكشف أقسام المدينة المختلفة</p>
+                    </div>
+                </div>
+                
+                <!-- Video 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="aspect-video bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center relative cursor-pointer" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+                        <span class="text-6xl">🎂</span>
+                        <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center">
+                                <i class="fas fa-play text-blue-500 text-2xl rtl:mr-1 rtl:ml-0"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-dark">أفضل لحظات أعياد الميلاد</h3>
+                        <p class="text-gray-500 text-sm">شاهد أجواء الاحتفالات</p>
+                    </div>
+                </div>
+                
+                <!-- Video 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="aspect-video bg-gradient-to-br from-green-500 to-green-700 flex items-center justify-center relative cursor-pointer" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+                        <span class="text-6xl">🎉</span>
+                        <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center">
+                                <i class="fas fa-play text-green-500 text-2xl rtl:mr-1 rtl:ml-0"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-dark">فعالياتFamilies</h3>
+                        <p class="text-gray-500 text-sm">لحظات عائلية سعيدة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div class="modal-overlay" id="video-modal">
+        <div class="modal-content max-w-4xl">
+            <div class="p-4">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold text-dark">الفيديو</h3>
+                    <button onclick="closeVideoModal()" class="text-gray-500 hover:text-dark">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                </div>
+                <div class="aspect-video">
+                    <iframe id="video-frame" class="w-full h-full rounded-lg" src="" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- About -->
+                <div>
+                    <div class="flex items-center space-x-3 rtl:space-x-reverse mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center">
+                            <span class="text-2xl">🎢</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-white">مدينه العاب</h3>
+                            <p class="text-primary font-semibold">نور المقدادية</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        الوجهة الأولى للترفيه العائلي في Diyala. نوفر أفضل التجارب الممتعة والآمنة لجميع الأعمار.
+                    </p>
+                    <div class="flex space-x-4 rtl:space-x-reverse">
+                        <a href="#" class="social-link social-facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link social-instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link social-whatsapp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-link social-youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">روابط سريعة</h4>
+                    <ul class="space-y-3 footer-links">
+                        <li><a href="index.html" class="hover:text-primary transition-colors">الرئيسية</a></li>
+                        <li><a href="about.html" class="hover:text-primary transition-colors">من نحن</a></li>
+                        <li><a href="games.html" class="hover:text-primary transition-colors">ألعابنا</a></li>
+                        <li><a href="pricing.html" class="hover:text-primary transition-colors">الأسعار</a></li>
+                        <li><a href="events.html" class="hover:text-primary transition-colors">الفعاليات</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition-colors">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">معلومات الاتصال</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-map-marker-alt text-primary"></i>
+                            <span>Diyala, Iraq</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone text-primary"></i>
+                            <span>+964 770 000 0000</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-primary"></i>
+                            <span>info@noor-almqadasia.com</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-clock text-primary"></i>
+                            <span>يومياً: 10:00 ص - 10:00 م</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">النشرة البريدية</h4>
+                    <p class="text-gray-400 mb-4">اشترك للحصول على أحدث العروض والأخبار</p>
+                    <form id="newsletter-form" class="space-y-3">
+                        <input type="email" placeholder="بريدك الإلكتروني" class="w-full px-4 py-3 rounded-lg newsletter-input">
+                        <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg font-bold hover:bg-orange-600 transition-all">
+                            اشترك
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2024 مدينه العاب نور المقدادية. جميع الحقوق محفوظة.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/9647700000000" target="_blank" aria-label="تواصل عبر واتساب">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox hidden" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" onclick="closeLightbox()">
+                <i class="fas fa-times"></i>
+            </button>
+            <img src="" alt="" id="lightbox-img" class="lightbox-img">
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Video Modal Functions
+        function openVideoModal(videoUrl) {
+            const modal = document.getElementById('video-modal');
+            const iframe = document.getElementById('video-frame');
+            if (modal && iframe) {
+                iframe.src = videoUrl + '?autoplay=1';
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+        
+        function closeVideoModal() {
+            const modal = document.getElementById('video-modal');
+            const iframe = document.getElementById('video-frame');
+            if (modal && iframe) {
+                iframe.src = '';
+                modal.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        }
+        
+        // Lightbox functions
+        function openLightbox(src, alt) {
+            const lightbox = document.getElementById('lightbox');
+            const img = document.getElementById('lightbox-img');
+            if (lightbox && img) {
+                img.src = src;
+                img.alt = alt;
+                lightbox.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+        
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            if (lightbox) {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        }
+        
+        // Close modal when clicking outside
+        const videoModal = document.getElementById('video-modal');
+        if (videoModal) {
+            videoModal.addEventListener('click', (e) => {
+                if (e.target === videoModal) {
+                    closeVideoModal();
+                }
+            });
+        }
+        
+        // Make functions globally available
+        window.openVideoModal = openVideoModal;
+        window.closeVideoModal = closeVideoModal;
+        window.openLightbox = openLightbox;
+        window.closeLightbox = closeLightbox;
+    </script>
+</body>
+</html>
